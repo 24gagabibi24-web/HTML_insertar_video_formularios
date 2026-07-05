@@ -1,0 +1,67 @@
+
+        /* ========================================================
+           CONSIGNA 1: ESTILOS INTERNOS - FORMULARIO DE ACCESO
+           ======================================================== */
+
+        /* [SELECTOR DE IDENTIFICADOR PURO]
+           Modifica el contenedor estructural único del login */
+        #acceso {
+            background-color: #ffffff;
+            border: 3px solid #2980b9; /* Borde grueso azul institucional */
+            border-radius: 12px;       /* Formato de tarjeta independiente */
+            padding: 30px;             /* Holgura interna */
+            max-width: 400px;          /* Ancho compacto para interfaz de login */
+            margin: 40px auto;         /* Centrado horizontal automático */
+            box-shadow: 0 8px 16px rgba(44, 62, 80, 0.15); /* Sombra de profundidad */
+        }
+
+        /* [SELECTOR COMBINADO: IDENTIFICADOR + ETIQUETA]
+           Mapeo: "#acceso" (ID) + "h2" (Etiqueta de tipo) */
+        #acceso h2 {
+            text-align: center;        /* Alineación centrada exclusiva */
+            color: #2c3e50;            /* Tonalidad oscura corporativa */
+            font-size: 22px;
+            text-transform: uppercase; /* Forzado de mayúsculas sostenidas */
+            margin-bottom: 25px;       /* Separación controlada */
+            letter-spacing: 1px;
+        }
+
+        /* [SELECTOR COMBINADO: IDENTIFICADOR + ETIQUETA]
+           Mapeo: "#acceso" (ID) + "label" (Etiqueta de tipo) */
+        #acceso label {
+            display: block;            /* Convierte la etiqueta en bloque sobre el input */
+            margin-bottom: 8px;        /* Separación vertical */
+            color: #2c3e50;
+            font-weight: bold;         /* Resalte para guiar al usuario */
+            font-size: 14px;
+        }
+
+        /* [SELECTOR COMBINADO: IDENTIFICADOR + CLASE]
+           Mapeo: "#acceso" (ID) + ".form-group" (Clase con punto) */
+        #acceso .form-group {
+            margin-bottom: 20px;       /* Incremento de margen para resolver colisión global */
+        }
+
+        /* [SELECTOR COMBINADO: IDENTIFICADOR + ETIQUETA + ATRIBUTO]
+           Mapeo: "#acceso" (ID) + "input" (Etiqueta) + "[type='text']" (Atributo entre corchetes) */
+        #acceso input[type="text"],
+        #acceso input[type="password"] {
+            width: 100%;               /* Cajas expandidas al ancho de la tarjeta */
+            border: 2px solid #bdc3c7; /* Contorno perimetral nítido */
+            border-radius: 6px;        /* Redondeado de esquinas */
+            padding: 12px;             /* Altura interna óptima para escritura */
+            background-color: #f8f9fa; /* Fondo gris sutil notorio de campo rellenable */
+            font-size: 15px;
+            box-sizing: border-box;    /* Previene desbordamiento por padding */
+            transition: all 0.3s ease; /* Transición suave de estados */
+        }
+
+        /* [SELECTOR DE PSEUDOCLASE COMBINADO CON IDENTIFICADOR]
+           Mapeo: "#acceso" (ID) + "input" (Etiqueta) + ":focus" (Pseudoclase dinámico) */
+        #acceso input:focus {
+            border-color: #27ae60;     /* El borde se ilumina en verde al activarse */
+            background-color: #ffffff; /* Fondo blanco puro al escribir */
+            box-shadow: 0 0 8px rgba(39, 174, 96, 0.3); /* Resplandor activo */
+            outline: none;
+        }
+  

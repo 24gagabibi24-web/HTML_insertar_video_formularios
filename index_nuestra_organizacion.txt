@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organización Sin Fines de Lucro</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Nuestra Organización</h1>
+        <p>Promocionando actividades y eventos para un mundo mejor.</p>
+    </header>
+
+    <main>
+        <!-- Formulario de acceso para usuarios registrados, usando controles de entrada de datos -->
+        <section id="acceso"> <!-- Sección del formulario de acceso -->
+            <h2>Acceso de Usuarios</h2>
+            <form action="/procesar-login" method="POST" autocomplete="on"> <!-- Formulario que envía los datos mediante POST -->
+                <div class="form-group">
+                    <label for="usuario">Nombre de usuario:</label> <!-- Etiqueta asociada al campo usuario -->
+                    <input type="text" id="usuario" name="usuario" placeholder="Ingrese su nombre de usuario" autocomplete="username" minlength="4" maxlength="20" required> <!-- Campo de texto obligatorio con validación básica -->
+                </div>
+                
+                <div class="form-group">
+                    <label for="contrasena">Contraseña:</label> <!-- Etiqueta asociada al campo contraseña -->
+                    <input type="password" id="contrasena" name="contrasena" placeholder="Ingrese su contraseña" autocomplete="current-password" minlength="6" maxlength="16" required> <!-- Campo protegido para contraseña -->
+                </div>
+                
+                <button type="submit">Enviar</button> <!-- Botón para enviar el formulario -->
+            </form>
+        </section>
+
+        <!-- Formulario de registro con campos de texto, selección, fecha, radio, email, teléfono y textarea -->
+        <section id="registro"> <!-- Sección del formulario de registro -->
+            <h2>Registro de Nuevos Usuarios</h2>
+            <form action="/procesar-registro" method="POST" autocomplete="on"> <!-- Formulario principal de registro -->
+                
+                <div class="form-group">
+                    <label for="nombre_completo">Nombre y apellido:</label>
+                    <input type="text" id="nombre_completo" name="nombre_completo" placeholder="Ingrese nombre y apellido" minlength="3" maxlength="60" required> <!-- Campo de texto obligatorio -->
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo_doc">Tipo de documento:</label>
+                    <select id="tipo_doc" name="tipo_doc" required> <!-- Lista desplegable para seleccionar una opción -->
+                        <option value="">Seleccione una opción...</option>
+                        <option value="DNI">DNI</option>
+                        <option value="RUT">RUT</option>
+                        <option value="Cedula">Cédula</option>
+                        <option value="Pasaporte">Pasaporte</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="num_doc">Número de documento:</label>
+                    <input type="text" id="num_doc" name="num_doc" placeholder="Ingrese número de documento" minlength="6" maxlength="15" pattern="[A-Za-z0-9-]+" required> <!-- Campo con patrón para letras, números y guion -->
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha_nac">Fecha de nacimiento:</label>
+                    <input type="date" id="fecha_nac" name="fecha_nac" required> <!-- Campo específico para fecha -->
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>Sexo:</label>
+                    <input type="radio" id="sexo_m" name="sexo" value="masculino" required> <!-- Opción única dentro del grupo sexo -->
+                    <label for="sexo_m" class="radio-label">Masculino</label>
+                    
+                    <input type="radio" id="sexo_f" name="sexo" value="femenino" required>
+                    <label for="sexo_f" class="radio-label">Femenino</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" autocomplete="email" required> <!-- Campo que valida formato de correo -->
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono móvil:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej.: +56912345678" pattern="[+0-9]{8,15}" required> <!-- Campo telefónico con validación básica -->
+                </div>
+
+                <div class="form-group">
+                    <label for="comentarios">Comentarios:</label>
+                    <textarea id="comentarios" name="comentarios" rows="4" maxlength="300" placeholder="Escriba sus comentarios aquí"></textarea> <!-- Área para texto extenso -->
+                </div>
+
+                <button type="submit">Registrar</button> <!-- Botón de envío del registro -->
+            </form>
+        </section>
+
+        <!-- Sección de videos relacionados colocada al final del contenido, según lo solicitado por la directiva -->
+        <section id="videos-relacionados">
+            <h2>Videos relacionados</h2>
+            <div class="video-container">
+                <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/S1-QwIRjM-A?si=c4Btxd3dlUJTwCSF"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Organización Sin Fines de Lucro.</p>
+    </footer>
+
+</body>
+</html>
